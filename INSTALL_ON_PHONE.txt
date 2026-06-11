@@ -1,0 +1,12 @@
+PulseForge is an installable offline mobile app package.
+
+Upload the contents of this folder to your HTTPS host.
+Open the hosted link on your phone.
+
+iPhone:
+Open in Safari, tap Share, then Add to Home Screen.
+
+Android:
+Open in Chrome, tap Install app or Add to Home screen.
+
+Your logs are stored locally on the phone. The session window now shows every exercise for the selected weekday and lets you quickly mark each exercise Full or Partial.
